@@ -2,9 +2,8 @@ Welcome to the Oeragbon4843 wiki!
 # Welcome
 
 Welcome to my WiKi Page.
-![Baby](C:\Users\ruthe\Desktop)
+![Baby.jpg](https://bitbucket.org/repo/y8by64B/images/2854267782-Baby.jpg)
 ## what's on Ruth's Baby Blog Repository.
-
 
 This wiki contains the link to my baby blog HTML.
 (file:///C:/Users/ruthe/Desktop/OEFinalProject/index.html) 
